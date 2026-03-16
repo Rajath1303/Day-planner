@@ -1,0 +1,49 @@
+{
+  "name": "ai-planner",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "build": {
+    "appId": "com.rajath.aiplanner",
+    "productName": "AI Planner",
+    "mac": {
+      "target": "dmg",
+      "icon": "build/app.icns"
+    }
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.2.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.8",
+    "@mui/material": "^7.3.8",
+    "@mui/x-date-pickers": "^8.27.0",
+    "@mui/x-date-pickers-pro": "^8.27.0",
+    "@tanstack/react-query": "^5.90.21",
+    "axios": "^1.13.5",
+    "concurrently": "^9.2.1",
+    "dayjs": "^1.11.19",
+    "embla-carousel-react": "^8.6.0",
+    "i": "^0.3.7",
+    "next": "16.1.6",
+    "npm": "^11.10.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "sass": "^1.97.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,8 @@
+.next
+node_modules
+venv
+.env
+__pycache__
+dist
+package-lock.json
+.DS_store
